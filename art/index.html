@@ -41,8 +41,8 @@ document.addEventListener('visibilitychange',function(){if(!document.hidden)r()}
 </script>
 <script src="Build/loader.js"></script>
 <script>
-const SALT='225564d6fcc2590ee6fb01433987f56a',ITER=250000,V='a29e9146';window.SITE_V=V;
-const SIZE={a:65268521,b:43759248,c:523903};
+const SALT='eebd2918df0cc20af5e9dfc7cdaa831c',ITER=250000,V='526cc9a9';window.SITE_V=V;
+const SIZE={a:68541933,b:43789881,c:524081};
 const hex=s=>new Uint8Array(s.match(/../g).map(h=>parseInt(h,16)));
 const $=id=>document.getElementById(id);
 async function keyOf(pw){const m=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
